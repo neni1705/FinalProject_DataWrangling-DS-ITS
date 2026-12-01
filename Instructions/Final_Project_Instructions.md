@@ -255,7 +255,7 @@ Both scores are measured on a scale of 0–100.
 
 GitHub commit counts alone will not determine individual contributions. The quality and substance of each student's work will also be considered.
 
-## 7. Final Presentation
+## 7. Final Presentation (Detailed information see myITS Classroom)
 
 Each group must deliver:
 
